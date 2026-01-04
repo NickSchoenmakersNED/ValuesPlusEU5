@@ -1,0 +1,106 @@
+﻿l_english:
+ # City proximity buildings
+ city_building_prox_0: "Regional Governorate"
+ city_building_prox_5: "Regional Governorate"
+ city_building_prox_10: "Regional Governorate"
+ city_building_prox_15: "Regional Governorate"
+ city_building_prox_20: "Regional Governorate"
+ city_building_prox_25: "Regional Governorate"
+ city_building_prox_30: "Regional Governorate"
+ city_building_prox_35: "Regional Governorate"
+ city_building_prox_40: "Regional Governorate"
+ city_building_prox_45: "Regional Governorate"
+ city_building_prox_50: "Regional Governorate"
+ city_building_prox_55: "Regional Governorate"
+ city_building_prox_60: "Regional Governorate"
+ city_building_prox_65: "Regional Governorate"
+ city_building_prox_70: "Regional Governorate"
+ city_building_prox_75: "Regional Governorate"
+ city_building_prox_80: "Regional Governorate"
+ city_building_prox_85: "Regional Governorate"
+ city_building_prox_90: "Regional Governorate"
+ city_building_prox_95: "Regional Governorate"
+ city_building_prox_100: "Regional Governorate"
+ 
+ # Town proximity buildings
+ town_building_prox_0: "Regional Governorate"
+ town_building_prox_5: "Regional Governorate"
+ town_building_prox_10: "Regional Governorate"
+ town_building_prox_15: "Regional Governorate"
+ town_building_prox_20: "Regional Governorate"
+ town_building_prox_25: "Regional Governorate"
+ town_building_prox_30: "Regional Governorate"
+ town_building_prox_35: "Regional Governorate"
+ town_building_prox_40: "Regional Governorate"
+ town_building_prox_45: "Regional Governorate"
+ town_building_prox_50: "Regional Governorate"
+ town_building_prox_55: "Regional Governorate"
+ town_building_prox_60: "Regional Governorate"
+ town_building_prox_65: "Regional Governorate"
+ town_building_prox_70: "Regional Governorate"
+ town_building_prox_75: "Regional Governorate"
+ town_building_prox_80: "Regional Governorate"
+ town_building_prox_85: "Regional Governorate"
+ town_building_prox_90: "Regional Governorate"
+ town_building_prox_95: "Regional Governorate"
+ town_building_prox_100: "Regional Governorate"
+ 
+ # Abolish Internal Tolls (Centralized)
+ Z_abolish_Internal_tolls_100_75: "Abolish Internal Tolls"
+ Z_abolish_Internal_tolls_75_50: "Abolish Internal Tolls"
+ Z_abolish_Internal_tolls_50_25: "Abolish Internal Tolls"
+ Z_abolish_Internal_tolls_25_0: "Abolish Internal Tolls"
+ 
+ # Central Tax Collection (Centralized)
+ Z_central_tax_collection_100_75: "Central Tax Collection"
+ Z_central_tax_collection_75_50: "Central Tax Collection"
+ Z_central_tax_collection_50_25: "Central Tax Collection"
+ Z_central_tax_collection_25_0: "Central Tax Collection"
+ 
+ # Conduct National Census (Centralized)
+ Z_conduct_national_census_100_75: "Conduct National Census"
+ Z_conduct_national_census_75_50: "Conduct National Census"
+ Z_conduct_national_census_50_25: "Conduct National Census"
+ Z_conduct_national_census_25_0: "Conduct National Census"
+ 
+ # Manage Military Registry (Centralized)
+ Z_manage_military_registry_100_75: "Manage Military Registry"
+ Z_manage_military_registry_75_50: "Manage Military Registry"
+ Z_manage_military_registry_50_25: "Manage Military Registry"
+ Z_manage_military_registry_25_0: "Manage Military Registry"
+ 
+ # Unify Legal Codes (Centralized)
+ Z_unify_legal_codes_100_75: "Unify Legal Codes"
+ Z_unify_legal_codes_75_50: "Unify Legal Codes"
+ Z_unify_legal_codes_50_25: "Unify Legal Codes"
+ Z_unify_legal_codes_25_0: "Unify Legal Codes"
+ 
+ # Charter Regional Development (Decentralized)
+ Z_charter_regional_development_100_75: "Charter Regional Development"
+ Z_charter_regional_development_75_50: "Charter Regional Development"
+ Z_charter_regional_development_50_25: "Charter Regional Development"
+ Z_charter_regional_development_25_0: "Charter Regional Development"
+ 
+ # Establish Inter-Regional Commerce (Decentralized)
+ Z_establish_inter_regional_commerce_100_75: "Establish Inter-Regional Commerce"
+ Z_establish_inter_regional_commerce_75_50: "Establish Inter-Regional Commerce"
+ Z_establish_inter_regional_commerce_50_25: "Establish Inter-Regional Commerce"
+ Z_establish_inter_regional_commerce_25_0: "Establish Inter-Regional Commerce"
+ 
+ # Establish Regional Militias (Decentralized)
+ Z_establish_regional_militias_100_75: "Establish Regional Militias"
+ Z_establish_regional_militias_75_50: "Establish Regional Militias"
+ Z_establish_regional_militias_50_25: "Establish Regional Militias"
+ Z_establish_regional_militias_25_0: "Establish Regional Militias"
+ 
+ # Establish Regional Schools (Decentralized)
+ Z_establish_regional_schools_100_75: "Establish Regional Schools"
+ Z_establish_regional_schools_75_50: "Establish Regional Schools"
+ Z_establish_regional_schools_50_25: "Establish Regional Schools"
+ Z_establish_regional_schools_25_0: "Establish Regional Schools"
+ 
+ # Mediate Local Disputes (Decentralized)
+ Z_mediate_local_disputes_100_75: "Mediate Local Disputes"
+ Z_mediate_local_disputes_75_50: "Mediate Local Disputes"
+ Z_mediate_local_disputes_50_25: "Mediate Local Disputes"
+ Z_mediate_local_disputes_25_0: "Mediate Local Disputes"

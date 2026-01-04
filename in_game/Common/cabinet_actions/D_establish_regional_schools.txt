@@ -1,0 +1,71 @@
+Z_establish_regional_schools_100_75 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 100
+		societal_value:centralization_vs_decentralization >= 75
+	}
+	country_modifier = {	
+		global_monthly_control = -0.001
+		global_monthly_literacy = 0.5
+		global_max_literacy = 5
+		institution_growth = 0.5
+		stability_cost = 0.5
+		global_peasants_estate_power = 0.5
+		nobles_estate_target_satisfaction = -0.1
+	}
+	allow_multiple = no
+}
+
+Z_establish_regional_schools_75_50 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 74
+		societal_value:centralization_vs_decentralization >= 50
+	}
+	country_modifier = {
+		global_monthly_control = -0.00075
+		global_monthly_literacy = 0.375
+		global_max_literacy = 3.75
+		institution_growth = 0.375
+		stability_cost = 0.375
+		global_peasants_estate_power = 0.375
+		nobles_estate_target_satisfaction = -0.075
+	}
+	allow_multiple = no
+}
+
+Z_establish_regional_schools_50_25 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 49
+		societal_value:centralization_vs_decentralization >= 25
+	}
+	country_modifier = {
+		global_monthly_control = -0.0005
+		global_monthly_literacy = 0.250
+		global_max_literacy = 2.50
+		institution_growth = 0.250
+		stability_cost = 0.250
+		global_peasants_estate_power = 0.250
+		nobles_estate_target_satisfaction = -0.05
+	}
+	allow_multiple = no
+}
+
+Z_establish_regional_schools_25_0 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 24
+		societal_value:centralization_vs_decentralization >= 0
+	}
+	country_modifier = {
+		global_monthly_control = -0.00025
+		global_monthly_literacy = 0.125
+		global_max_literacy = 1.25
+		institution_growth = 0.125
+		stability_cost = 0.125
+		global_peasants_estate_power = 0.125
+		nobles_estate_target_satisfaction = -0.025
+	}
+	allow_multiple = no
+}

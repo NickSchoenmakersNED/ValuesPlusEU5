@@ -1,0 +1,11 @@
+﻿{
+	"name":	"Values+",
+	"id":	"Values.MyMod",
+	"version":	"1.0",
+	"supported_game_version":	"1.0.10",
+	"short_description":	"Mod about ",
+	"tags":	["Gameplay", "Government and Estates", "Overhaul"],
+	"relationships":	[],
+	"game_custom_data":	{
+}
+}

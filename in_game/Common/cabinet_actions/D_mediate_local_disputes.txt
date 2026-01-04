@@ -1,0 +1,59 @@
+Z_mediate_local_disputes_100_75 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 100
+		societal_value:centralization_vs_decentralization >= 75
+	}
+	country_modifier = {
+		global_estate_satisfaction_recovery = 0.1
+		monthly_legitimacy = 0.05
+		global_monthly_control = -0.002
+		monthly_diplomats = -0.1
+	}
+	allow_multiple = no
+}
+
+Z_mediate_local_disputes_75_50 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 74
+		societal_value:centralization_vs_decentralization >= 50
+	}
+	country_modifier = {
+		global_estate_satisfaction_recovery = 0.075
+		monthly_legitimacy = 0.0375
+		global_monthly_control = -0.0015
+		monthly_diplomats = -0.075
+	}
+	allow_multiple = no
+}
+
+Z_mediate_local_disputes_50_25 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 49
+		societal_value:centralization_vs_decentralization >= 25
+	}
+	country_modifier = {
+		global_estate_satisfaction_recovery = 0.05
+		monthly_legitimacy = 0.025
+		global_monthly_control = -0.001
+		monthly_diplomats = -0.050
+	}
+	allow_multiple = no
+}
+
+Z_mediate_local_disputes_25_0 = {
+	ability = adm
+	allow = {
+		societal_value:centralization_vs_decentralization <= 24
+		societal_value:centralization_vs_decentralization >= 0
+	}
+	country_modifier = {
+		global_estate_satisfaction_recovery = 0.025
+		monthly_legitimacy = 0.0125
+		global_monthly_control = -0.0005
+		monthly_diplomats = -0.025
+	}
+	allow_multiple = no
+}

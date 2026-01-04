@@ -1,0 +1,925 @@
+﻿city_building_prox_0 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 0
+        local_crown_estate_power = -0.0
+    }
+}
+
+city_building_prox_5 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 2.5
+        local_crown_estate_power = -0.01
+    }
+}
+
+city_building_prox_10 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 5
+        local_crown_estate_power = -0.02
+    }
+}
+
+city_building_prox_15 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 7.5
+        local_crown_estate_power = -0.03
+    }
+}
+
+city_building_prox_20 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 10
+        local_crown_estate_power = -0.04
+    }
+}
+
+city_building_prox_25 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 12.5
+        local_crown_estate_power = -0.05
+    }
+}
+
+city_building_prox_30 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 15
+        local_crown_estate_power = -0.06
+    }
+}
+
+city_building_prox_35 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 17.5
+        local_crown_estate_power = -0.07
+    }
+}
+
+city_building_prox_40 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 20
+        local_crown_estate_power = -0.08
+    }
+}
+
+city_building_prox_45 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 22.5
+        local_crown_estate_power = -0.09
+    }
+}
+
+city_building_prox_50 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 25
+        local_crown_estate_power = -0.10
+    }
+}
+
+city_building_prox_55 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 27.5
+        local_crown_estate_power = -0.11
+    }
+}
+
+city_building_prox_60 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 30
+        local_crown_estate_power = -0.12
+    }
+}
+
+city_building_prox_65 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 32.5
+        local_crown_estate_power = -0.13
+    }
+}
+
+city_building_prox_70 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 35
+        local_crown_estate_power = -0.14
+    }
+}
+
+city_building_prox_75 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 37.5
+        local_crown_estate_power = -0.15
+    }
+}
+
+city_building_prox_80 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 40
+        local_crown_estate_power = -0.16
+    }
+}
+
+city_building_prox_85 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 42.5
+        local_crown_estate_power = -0.17
+    }
+}
+
+city_building_prox_90 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 45
+        local_crown_estate_power = -0.18
+    }
+}
+
+city_building_prox_95 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 47.5
+        local_crown_estate_power = -0.19
+    }
+}
+
+city_building_prox_100 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = yes
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 50
+        local_crown_estate_power = -0.20
+    }
+}
+
+
+
+town_building_prox_0 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 0
+        local_crown_estate_power = -0.0
+    }
+}
+
+town_building_prox_5 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 1.25
+        local_crown_estate_power = -0.005
+    }
+}
+
+town_building_prox_10 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 2.5
+        local_crown_estate_power = -0.01
+    }
+}
+
+town_building_prox_15 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 3.75
+        local_crown_estate_power = -0.015
+    }
+}
+
+town_building_prox_20 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 5
+        local_crown_estate_power = -0.02
+    }
+}
+
+town_building_prox_25 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 6.25
+        local_crown_estate_power = -0.025
+    }
+}
+
+town_building_prox_30 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 7.5
+        local_crown_estate_power = -0.03
+    }
+}
+
+town_building_prox_35 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 8.75
+        local_crown_estate_power = -0.035
+    }
+}
+
+town_building_prox_40 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 10
+        local_crown_estate_power = -0.04
+    }
+}
+
+town_building_prox_45 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 11.25
+        local_crown_estate_power = -0.045
+    }
+}
+
+town_building_prox_50 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 12.5
+        local_crown_estate_power = -0.05
+    }
+}
+
+town_building_prox_55 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 13.75
+        local_crown_estate_power = -0.055
+    }
+}
+
+town_building_prox_60 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 15
+        local_crown_estate_power = -0.06
+    }
+}
+
+town_building_prox_65 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 16.25
+        local_crown_estate_power = -0.065
+    }
+}
+
+town_building_prox_70 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 17.5
+        local_crown_estate_power = -0.07
+    }
+}
+
+town_building_prox_75 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 18.75
+        local_crown_estate_power = -0.075
+    }
+}
+
+town_building_prox_80 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 20
+        local_crown_estate_power = -0.08
+    }
+}
+
+town_building_prox_85 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 21.25
+        local_crown_estate_power = -0.085
+    }
+}
+
+town_building_prox_90 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 22.5
+        local_crown_estate_power = -0.09
+    }
+}
+
+town_building_prox_95 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 23.75
+        local_crown_estate_power = -0.095
+    }
+}
+
+town_building_prox_100 = {
+    country_potential = {
+        always = no
+    }
+    allow = {
+        always = no
+    }
+    is_foreign = no
+    pop_type = nobles
+    max_levels = 1
+    employment_size = 0.01
+    category = government_category
+    town = yes
+    city = no
+    forbidden_for_estates = yes
+    build_time = 1
+    modifier = {
+        local_proximity_source = 25
+        local_crown_estate_power = -0.10
+    }
+}

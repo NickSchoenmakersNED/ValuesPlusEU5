@@ -1,0 +1,31 @@
+monthly_country_pulse = {
+    on_actions = {
+        update_prox_buildings_monthly
+    }
+}
+
+update_prox_buildings_monthly = {
+    effect = {
+        # City logic
+        every_owned_location = {
+            limit = {
+                location_rank = location_rank:city
+                is_province_capital = yes
+            }
+            update_proximity_buildings_for_location = {
+                BUILDING_PREFIX = city_building_prox
+            }
+        }
+
+        # Town logic
+        every_owned_location = {
+            limit = {
+                location_rank = location_rank:town
+                is_province_capital = yes
+            }
+            update_proximity_buildings_for_location = {
+                BUILDING_PREFIX = town_building_prox
+            }
+        }
+    }
+}

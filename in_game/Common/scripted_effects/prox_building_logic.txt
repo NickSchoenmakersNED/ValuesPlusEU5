@@ -1,0 +1,563 @@
+update_proximity_buildings_for_location = {
+    # BUILDING_PREFIX = the prefix for building types (city_building_prox, town_building_prox)
+    
+    # Remove EVERYTHING)
+    if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization < 0 } }
+        
+        destroy_all_proximity_buildings = { BUILDING_PREFIX = $BUILDING_PREFIX$ }
+    }
+    
+    # 100
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 100 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 100
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_100 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_100 value = 1 }
+        }
+    }
+    
+    # 95
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 95 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 95
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_95 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_95 value = 1 }
+        }
+    }
+    
+    # 90
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 90 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 90
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_90 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_90 value = 1 }
+        }
+    }
+    
+    # 85
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 85 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 85
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_85 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_85 value = 1 }
+        }
+    }
+    
+    # 80
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 80 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 80
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_80 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_80 value = 1 }
+        }
+    }
+    
+    # 75
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 75 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 75
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_75 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_75 value = 1 }
+        }
+    }
+    
+    # 70
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 70 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 70
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_70 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_70 value = 1 }
+        }
+    }
+    
+    # 65
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 65 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 65
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_65 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_65 value = 1 }
+        }
+    }
+    
+    # 60
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 60 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 60
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_60 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_60 value = 1 }
+        }
+    }
+    
+    # 55
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 55 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 55
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_55 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_55 value = 1 }
+        }
+    }
+    
+    # 50
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 50 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 50
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_50 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_50 value = 1 }
+        }
+    }
+    
+    # 45
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 45 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 45
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_45 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_45 value = 1 }
+        }
+    }
+    
+    # 40
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 40 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 40
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_40 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_40 value = 1 }
+        }
+    }
+    
+    # 35
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 35 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 35
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_35 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_35 value = 1 }
+        }
+    }
+    
+    # 30
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 30 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 30
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_30 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_30 value = 1 }
+        }
+    }
+    
+    # 25
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 25 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 25
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_25 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_25 value = 1 }
+        }
+    }
+    
+    # 20
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 20 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 20
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_20 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_20 value = 1 }
+        }
+    }
+    
+    # 15
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 15 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 15
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_15 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_15 value = 1 }
+        }
+    }
+    
+    # 10
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 10 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 10
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_10 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_10 value = 1 }
+        }
+    }
+    
+    # 5
+    else_if = {
+        limit = { owner = { societal_value:centralization_vs_decentralization >= 5 } }
+        
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 5
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_5 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_5 value = 1 }
+        }
+    }
+    
+    # 0 (CATCH ALL for >= 0)
+    else = {
+        destroy_all_proximity_buildings_except = { 
+            BUILDING_PREFIX = $BUILDING_PREFIX$
+            KEEP_LEVEL = 0
+        }
+        
+        if = {
+            limit = { NOT = { has_building = building_type:$BUILDING_PREFIX$_0 } }
+            change_building_level_in_location = { building = building_type:$BUILDING_PREFIX$_0 value = 1 }
+        }
+    }
+}
+
+destroy_all_proximity_buildings = {
+    # Destroys all proximity buildings for the given prefix
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_0 } destroy_building = "building(building_type:$BUILDING_PREFIX$_0|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_5 } destroy_building = "building(building_type:$BUILDING_PREFIX$_5|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_10 } destroy_building = "building(building_type:$BUILDING_PREFIX$_10|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_15 } destroy_building = "building(building_type:$BUILDING_PREFIX$_15|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_20 } destroy_building = "building(building_type:$BUILDING_PREFIX$_20|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_25 } destroy_building = "building(building_type:$BUILDING_PREFIX$_25|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_30 } destroy_building = "building(building_type:$BUILDING_PREFIX$_30|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_35 } destroy_building = "building(building_type:$BUILDING_PREFIX$_35|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_40 } destroy_building = "building(building_type:$BUILDING_PREFIX$_40|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_45 } destroy_building = "building(building_type:$BUILDING_PREFIX$_45|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_50 } destroy_building = "building(building_type:$BUILDING_PREFIX$_50|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_55 } destroy_building = "building(building_type:$BUILDING_PREFIX$_55|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_60 } destroy_building = "building(building_type:$BUILDING_PREFIX$_60|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_65 } destroy_building = "building(building_type:$BUILDING_PREFIX$_65|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_70 } destroy_building = "building(building_type:$BUILDING_PREFIX$_70|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_75 } destroy_building = "building(building_type:$BUILDING_PREFIX$_75|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_80 } destroy_building = "building(building_type:$BUILDING_PREFIX$_80|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_85 } destroy_building = "building(building_type:$BUILDING_PREFIX$_85|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_90 } destroy_building = "building(building_type:$BUILDING_PREFIX$_90|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_95 } destroy_building = "building(building_type:$BUILDING_PREFIX$_95|owner)" }
+    if = { limit = { has_building = building_type:$BUILDING_PREFIX$_100 } destroy_building = "building(building_type:$BUILDING_PREFIX$_100|owner)" }
+}
+
+destroy_all_proximity_buildings_except = {
+    # KEEP_LEVEL = the level to keep (e.g., 50 means keep the _50 building)
+    # Destroys all buildings EXCEPT the one matching KEEP_LEVEL
+    
+    # Destroy _0 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_0 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 0 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_0|owner)"
+        }
+    }
+    
+    # Destroy _5 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_5 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 5 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_5|owner)"
+        }
+    }
+    
+    # Destroy _10 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_10 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 10 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_10|owner)"
+        }
+    }
+    
+    # Destroy _15 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_15 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 15 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_15|owner)"
+        }
+    }
+    
+    # Destroy _20 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_20 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 20 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_20|owner)"
+        }
+    }
+    
+    # Destroy _25 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_25 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 25 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_25|owner)"
+        }
+    }
+    
+    # Destroy _30 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_30 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 30 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_30|owner)"
+        }
+    }
+    
+    # Destroy _35 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_35 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 35 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_35|owner)"
+        }
+    }
+    
+    # Destroy _40 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_40 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 40 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_40|owner)"
+        }
+    }
+    
+    # Destroy _45 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_45 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 45 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_45|owner)"
+        }
+    }
+    
+    # Destroy _50 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_50 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 50 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_50|owner)"
+        }
+    }
+    
+    # Destroy _55 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_55 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 55 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_55|owner)"
+        }
+    }
+    
+    # Destroy _60 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_60 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 60 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_60|owner)"
+        }
+    }
+    
+    # Destroy _65 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_65 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 65 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_65|owner)"
+        }
+    }
+    
+    # Destroy _70 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_70 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 70 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_70|owner)"
+        }
+    }
+    
+    # Destroy _75 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_75 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 75 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_75|owner)"
+        }
+    }
+    
+    # Destroy _80 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_80 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 80 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_80|owner)"
+        }
+    }
+    
+    # Destroy _85 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_85 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 85 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_85|owner)"
+        }
+    }
+    
+    # Destroy _90 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_90 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 90 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_90|owner)"
+        }
+    }
+    
+    # Destroy _95 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_95 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 95 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_95|owner)"
+        }
+    }
+    
+    # Destroy _100 unless we're keeping it
+    if = { 
+        limit = { has_building = building_type:$BUILDING_PREFIX$_100 } 
+        
+        if = {
+            limit = { NOT = { always = $KEEP_LEVEL$ = 100 } }
+            destroy_building = "building(building_type:$BUILDING_PREFIX$_100|owner)"
+        }
+    }
+}
